@@ -1,0 +1,173 @@
+GAI INTERACTION LOG
+Teaching quality and tuition cross-subsidies in Hong Kong’s taught master’s programmes
+
+This condensed log summarises the main points across two stages of revision. Entries 1–4
+summarise the earlier Gemini exchanges, and Entries 5–13 condense the subsequent ChatGPT
+conversation. Both sides have been condensed for clarity and brevity. This is a summary
+of the main content, not a verbatim transcript. Financial examples in early
+exchanges are hypothetical. The paper later dropped the fixed reinvestment percentage.
+
+PART I   /   GEMINI     •     INITIAL DRAFT AND REVISION
+
+01   Reviewing the initial draft
+
+Student  —  Could you assess my first draft as a university general education paper?
+Please set formatting aside for now and identify gaps in the argument.
+
+Gemini  —  The HK$42 million calculation assumes that about 140 students all pay the
+full-time fee. Treat it as an upper bound under that assumption and account for operating
+costs. Explain why a timetable designed for working students might create difficulties
+for recent graduates. Consider barriers to taking optional projects and differences in
+the teaching calendars at CUHK and Imperial. Check the geographical setting of Gros et
+al., the causal wording used for Zhang et al., the lecture hall capacities and the number
+of tests mentioned in the conclusion.
+
+02   Making the reasoning easier to follow
+
+Student  —  The course allows some use of AI. How could I make the paper easier to follow
+while keeping the writing professional?
+
+Gemini  —  The reader has to supply several steps in the argument, particularly between
+the teaching analysis and the funding proposal. Short transitions would help. In Section
+3.1, introduce the department’s abbreviation once to avoid repeating its full name.
+Choose a consistent narrative voice. I provided a sample paragraph illustrating these
+changes.
+
+03   Setting limits on the revision
+
+Student  —  Please add transitions only where they are essential. I would prefer to keep
+some conversational expressions so that the paper still sounds like me. Could you reread
+the whole draft and identify the missing steps in my argument?
+
+Gemini  —  Introduce the needs of recent graduates earlier. Explain what working students
+gain from their jobs and why optional projects may be difficult to access. I suggested
+testing a 15–20% allocation under an assumed operating cost of about half of gross
+revenue. I also suggested clarifying who would oversee reinvestment and how practice and
+research staff would share teaching. Reserve transitions for the moves from pedagogy to
+finance, from finance to governance and from staffing to curriculum design.
+
+04   Producing a revised draft
+
+Student  —  Please produce a revised version of the body using my existing structure and
+the changes we agreed on. Keep the transitions brief and the wording natural.
+
+Gemini  —  I produced a revised body of approximately 1,520 words. I made the reasoning
+more explicit, adjusted transitions and phrasing, revised the way several figures and
+citations were presented, and removed the redundant subsection heading in the conclusion.
+This version retained a proposed reinvestment percentage.
+
+PART II   /   CHATGPT     •     ARGUMENT, EVIDENCE AND FINAL REVIEW
+
+05   What can the curriculum establish?
+
+Student  —  Could you assess the logic of my Assignment 3 draft as a university general
+education paper?
+
+ChatGPT  —  The shift from working students to recent graduates explains why access to
+guided practice matters. The curriculum can tell you whether students must undertake a
+supervised project. It cannot tell you how many students choose one or how well they
+perform at work. A lecture hall’s capacity also tells you little about actual enrolment.
+Focus on which skills every student must demonstrate. Keep the proposed capstone within
+the existing 24 units and explain how industry mentors and research staff would
+contribute. In an illustrative budget, spending HK$8.4 million from a HK$21 million
+surplus would leave HK$12.6 million. If the entire surplus previously supported research,
+the reduction would be 40%. These are hypothetical figures.
+
+06   Can teaching improve without reducing research support?
+
+Student  —  The file entitled FinalPaper appears to be my latest version. Could you
+reassess it and compare it with the earlier draft?
+
+ChatGPT  —  The programme’s published objectives give you a clearer standard for judging
+the curriculum. Your revised discussion also recognises that students may value
+reputation and professional networks. The remaining question is who bears the cost of
+reform. Even if the programme earns a surplus, we cannot infer its size without knowing
+the full cost of teaching. Your proposal to use additional fee revenue raises a related
+concern. Should students have to pay more for training the university already promised?
+Explain which teaching obligations existing tuition must cover before funds are
+redistributed.
+
+07   Keeping the recommendation on cost accounting
+
+Student  —  I propose five limited changes. I would qualify the surplus estimate in the
+abstract, remove the claim about AI and examinations, distinguish likely room for
+reinvestment from the amount available, and revise both funding passages in Section 4.1.
+Would this resolve the main issues while retaining my professor’s point about internal
+cost accounting?
+
+ChatGPT  —  Keep the recommendation for programme-level cost accounting. High gross
+revenue alone cannot establish which explanation for large classes is more likely. A
+written exam can test analysis and written communication, so specify what it cannot fully
+assess, particularly teamwork and oral communication. Distinguish proposed fee increases
+from approved ones. Use existing tuition to cover basic teaching duties and treat any
+subsequent increase as transitional funding. Align the conclusion with what students are
+formally required to demonstrate.
+
+08   Applying the assessment rubric
+
+Student  —  Using the five criteria in the marking guide, how would you assess
+FinalPaper_Revised? Which aspects would most affect the result?
+
+ChatGPT  —  I estimated approximately 86 out of 100 using my own illustrative weighting.
+The course rubric gives qualitative descriptors, so this estimate cannot predict the
+actual grade. The paper links a local case to the university’s wider responsibilities and
+considers objections to the reform. A reader could still ask how the estimated HK$30
+million in annual revenue accounts for full-time and part-time fees. An assumed mix of 94
+full-time and 46 part-time students would produce roughly that amount, but the actual mix
+would require evidence. I also suggested narrowing the causal claim in the introduction
+and checking that the conclusion used the same standard.
+
+09   Checking the course instructions
+
+Student  —  Could you compare my Assignment 4 file with the course announcement and the
+A7 and A8 handouts? Please distinguish definite submission problems from optional
+improvements.
+
+ChatGPT  —  The file includes the required personal details, headings and references. I
+initially flagged the length. I also identified the interaction-log link, the initial
+draft, the reflection, significant instructor feedback and the signed VeriGuide
+declaration as items to check before submission. The course handout gives specific late
+penalties. It does not assign a fixed deduction to every omission.
+
+10   Correcting the word-count interpretation and checking sources
+
+Student  —  The 1,500-word requirement is a minimum. Please take that into account.
+
+ChatGPT  —  I withdrew the length concern. The three course pages support the stated
+examination weights of 60%, 70% and 70%. The passage on p. 76 of Zhang et al. (2020)
+reports that 82% of Hong Kong academics preferred research in a 2018 survey. The
+percentage alone cannot establish what caused that preference. I recommended separating
+this background statistic from the authors’ own STEM study and suggested the expression
+“devote substantial time to coaching”.
+
+11   Preparing the reflection and documenting feedback
+
+Student  —  Please use this conversation to prepare my reflection and a condensed summary
+of the main points from our exchanges. I have provided the original paper, a later version and my professor’s
+feedback. Please make the language slightly more formal.
+
+ChatGPT  —  I drafted a reflection and a condensed summary of the main exchanges. I
+distinguished the instructor’s comments on intended learning outcomes, teaching costs and
+joint cost accounting from my own suggestions. The instructor had supplied a separate
+Gemini example about MBA fees. I did not count that example as a student interaction. The
+two draft papers supplied at this stage did not include the earlier AI record.
+
+12   Revisiting the proposal feedback
+
+Student  —  I have attached the earlier feedback on my proposal.
+
+ChatGPT  —  The instructor had already asked you to distinguish documented practices from
+inferences. I revised the reflection to recognise that contribution and organised the
+feedback in chronological order.
+
+13   Combining the two records for sharing
+
+Student  —  I have supplied my earlier AI record. Could you polish this conversation and
+make the combined log accessible through a GitHub link? I cannot share a link to this
+chat directly.
+
+ChatGPT  —  I combined the four Gemini exchanges recorded in the earlier document and the
+later ChatGPT conversation into a condensed log of the main points. The earlier document includes a
+request for a revised body, so the reflection should explicitly acknowledge this use of
+Gemini. I removed personal details from the shareable copy. I could not publish directly
+to GitHub from this chat.
